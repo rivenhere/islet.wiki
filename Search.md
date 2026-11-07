@@ -4,6 +4,15 @@
 
 The search box is the center of Islet. Type and press **Enter** to search the web with the current engine.
 
+## Going to an address
+
+Type an address and press **Enter** to open it directly instead of searching. It isn't added to search history.
+
+- Addresses starting with `https://` or `http://` always open.
+- `localhost` and IP addresses open too, with an optional port and path: `localhost:3000`, `192.168.1.1`.
+- A domain without `https://`, such as `github.com` or `bbc.co.uk/news`, opens when it ends in a common ending (`.com`, `.org`, `.net`, `.io`, `.dev`, `.app`, `.ai`, `.cn`, `.jp`, `.uk` and others).
+- Endings that are also file extensions are searched instead, so `readme.md`, `main.py` and `vue.js` stay searches. For a site on a less common ending, type `https://` in front.
+
 ## Search engines
 
 The engine is shown on the left of the box, such as `bing://`. Click it to switch.
