@@ -6,9 +6,17 @@
 
 Browsers keep focus in the address bar on new tab pages from extensions, and pages can't take it. Press **Ctrl+K** to jump to Islet's search box, or turn on **Focus search on new tab (experimental)** in [Settings](Settings#experimental-focus-search-on-new-tab).
 
-### Chrome says `CRX_REQUIRED_PROOF_MISSING`
+### Chrome says "This extension is not listed in the Chrome Web Store and may have been added without your knowledge."
 
-You opened the `.crx` from a download link. Unzip `islet-vX.Y.Z-chrome-crx.zip` and drag the `.crx` onto `chrome://extensions` with Developer mode on, or use the unpacked zip. See [Installation](Installation).
+Chrome disabled the `.crx` install because it doesn't come from the Chrome Web Store, and it won't let you turn it back on. This happens mostly on Windows and macOS. Remove Islet from `chrome://extensions` and install the [unpacked zip](Installation#chrome--edge-unpacked-zip-every-system) instead.
+
+The unpacked version counts as a different extension, so it starts with default settings. If you exported a backup before, import it under **Settings → System → Settings Backup**.
+
+### Chrome says "Your file couldn't be accessed. It may have been removed, edited, or deleted."
+
+Islet was installed from the unpacked zip, and its folder was moved or deleted. Chrome loads Islet from that folder every time, so it needs to stay in place.
+
+Unzip `islet-vX.Y.Z-chrome.zip` again **into the same place** with the same folder name, then click the reload icon on Islet's card in `chrome://extensions`. Your settings are kept, because Chrome ties them to the folder's location. Don't click **Remove** first: that deletes Islet's settings. If you can't restore the old location, remove the card and use **Load unpacked** on the new folder; Islet then starts with default settings.
 
 ### Chrome on Linux won't load the folder
 

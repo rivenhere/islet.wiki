@@ -20,7 +20,7 @@ Keep the folder in place: the browser loads Islet from it. To update, replace th
 
 The browser keeps its own copy, so you can delete the files afterwards.
 
-> Don't open a `.crx` straight from a download link. Chrome then tries to install it from the download and rejects it with `CRX_REQUIRED_PROOF_MISSING`, because it only installs downloaded `.crx` files from the Chrome Web Store. On Windows and macOS, Chrome may also disable a `.crx` installed by drag and drop; use the unpacked zip there.
+> On Windows and macOS, Chrome may disable a `.crx` installed by drag and drop and not let you turn it back on. Use the unpacked zip there. See the [FAQ](FAQ#chrome-says-this-extension-is-not-listed-in-the-chrome-web-store-and-may-have-been-added-without-your-knowledge).
 
 ## Firefox
 
